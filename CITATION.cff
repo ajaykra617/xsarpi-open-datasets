@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: "If you use these datasets, please cite XSARPI."
+title: "XSARPI Open Datasets"
+authors:
+  - name: "XSARPI"
+url: "https://xsarpi.com/products/datasets"
+license: CC-BY-NC-4.0
+date-released: "2026-07-09"
